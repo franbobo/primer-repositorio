@@ -1,0 +1,28 @@
+h1 {
+    background-color: rgb(0, 0, 0);
+}
+h1 {
+font-size: 48px;
+}
+img {
+width: 50px;
+}
+.nasa{
+    width: 500px;
+}
+h2{
+    list-style-type:none ;
+    padding: 50px;
+}
+ul{
+    list-style-type:none ;
+    padding: 50px;
+}
+li{
+    display: inline-block;
+}
+body {
+    background-image: url(https://images.pexels.com/photos/110854/pexels-photo-110854.jpeg?cs=srgb&dl=espacio-estrellas-galaxia-110854.jpg&fm=jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
